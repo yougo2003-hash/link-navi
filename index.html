@@ -17,6 +17,15 @@ if (!data.some(x => x.id === 'public-2')) {
     fav: false
   });
 }
+if (!data.some(x => x.id === 'public-3')) {
+  data.unshift({
+    id: 'public-3',
+    name: 'Monsnode(Monstics)',
+    url: 'https://monsnode.com/',
+    cat: 'SNS',
+    fav: false
+  });
+}
 $('q').oninput=render;
 $('filter').onchange=render;
 render();</script></body></html>

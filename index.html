@@ -8,6 +8,15 @@ const $=id=>document.getElementById(id),key='link-navi-v1';let data=[],editing=n
     fav: false
   });
 }
+if (!data.some(x => x.id === 'public-2')) {
+  data.unshift({
+    id: 'public-2',
+    name: 'Twivideo',
+    url: 'https://twivideo.net/',
+    cat: 'SNS',
+    fav: false
+  });
+}
 $('q').oninput=render;
 $('filter').onchange=render;
 render();</script></body></html>

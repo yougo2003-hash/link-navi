@@ -44,24 +44,6 @@ if (!data.some(x => x.id === 'public-5')) {
     fav: false
   });
 }
-if (!data.some(x => x.id === 'public-6')) {
-  data.unshift({
-    id: 'public-6',
-    name: 'ついどう',
-    url: 'https://www.twidou.link/',
-    cat: 'SNS',
-    fav: false
-  });
-}
-if (!data.some(x => x.id === 'public-7')) {
-  data.unshift({
-    id: 'public-7',
-    name: 'ツイフリックス',
-    url: 'https://twiflix.jp/recent',
-    cat: 'SNS',
-    fav: false
-  });
-}
 $('q').oninput=render;
 $('filter').onchange=render;
 render();</script></body></html>
